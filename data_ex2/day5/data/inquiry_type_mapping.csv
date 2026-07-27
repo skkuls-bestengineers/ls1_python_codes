@@ -1,0 +1,46 @@
+﻿inquiry_type_raw,inquiry_type_code,inquiry_type_standard_ko,inquiry_group
+로그인,LOGIN,로그인·계정 접근,Account
+Login,LOGIN,로그인·계정 접근,Account
+ログイン,LOGIN,로그인·계정 접근,Account
+登录,LOGIN,로그인·계정 접근,Account
+Inicio de sesión,LOGIN,로그인·계정 접근,Account
+Connexion,LOGIN,로그인·계정 접근,Account
+Anmeldung,LOGIN,로그인·계정 접근,Account
+Đăng nhập,LOGIN,로그인·계정 접근,Account
+배송,DELIVERY,배송·물류,Logistics
+Delivery,DELIVERY,배송·물류,Logistics
+配送,DELIVERY,배송·물류,Logistics
+Entrega,DELIVERY,배송·물류,Logistics
+Livraison,DELIVERY,배송·물류,Logistics
+Lieferung,DELIVERY,배송·물류,Logistics
+Giao hàng,DELIVERY,배송·물류,Logistics
+제품고장,PRODUCT_ISSUE,제품 고장·기술 문제,Technical
+Product issue,PRODUCT_ISSUE,제품 고장·기술 문제,Technical
+製品不具合,PRODUCT_ISSUE,제품 고장·기술 문제,Technical
+产品故障,PRODUCT_ISSUE,제품 고장·기술 문제,Technical
+Fallo del producto,PRODUCT_ISSUE,제품 고장·기술 문제,Technical
+Panne,PRODUCT_ISSUE,제품 고장·기술 문제,Technical
+Produktfehler,PRODUCT_ISSUE,제품 고장·기술 문제,Technical
+Lỗi sản phẩm,PRODUCT_ISSUE,제품 고장·기술 문제,Technical
+사용법,MANUAL,사용법·설명서,Information
+Manual,MANUAL,사용법·설명서,Information
+説明書,MANUAL,사용법·설명서,Information
+说明书,MANUAL,사용법·설명서,Information
+Manuel,MANUAL,사용법·설명서,Information
+Handbuch,MANUAL,사용법·설명서,Information
+Hướng dẫn,MANUAL,사용법·설명서,Information
+환불,REFUND,환불·결제,Billing
+Refund,REFUND,환불·결제,Billing
+返金,REFUND,환불·결제,Billing
+退款,REFUND,환불·결제,Billing
+Reembolso,REFUND,환불·결제,Billing
+Remboursement,REFUND,환불·결제,Billing
+Rückerstattung,REFUND,환불·결제,Billing
+Hoàn tiền,REFUND,환불·결제,Billing
+보증,WARRANTY,보증·정책,Policy
+Warranty,WARRANTY,보증·정책,Policy
+保証,WARRANTY,보증·정책,Policy
+保修,WARRANTY,보증·정책,Policy
+Garantía,WARRANTY,보증·정책,Policy
+Garantie,WARRANTY,보증·정책,Policy
+Bảo hành,WARRANTY,보증·정책,Policy

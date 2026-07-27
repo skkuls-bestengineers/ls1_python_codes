@@ -1,0 +1,98 @@
+﻿inquiry_id,received_at,country,language,product_code,inquiry_type,inquiry_text,original_text,had_html,had_url,had_line_break,had_extra_whitespace,before_length,clean_text,after_length
+INQ-202607-001,2026-07-01 09:15:00,South Korea,ko,NX-100,로그인,앱에 로그인하려고 하면 오류 코드 ERR-401이 표시됩니다. 비밀번호를 변경해도 동일합니다.,  앱에 로그인하려고 하면	오류 코드 ERR-401이 표시됩니다.   비밀번호를 변경해도 동일합니다.  ,False,False,False,True,58,앱에 로그인하려고 하면 오류 코드 ERR-401이 표시됩니다. 비밀번호를 변경해도 동일합니다.,52
+INQ-202607-002,2026-07-01 10:42:00,대한민국,한국어,NX-200,배송,배송 조회 페이지에서 주문 상태가 3일째 변경되지 않습니다. 확인 부탁드립니다.,<p>배송 조회 페이지에서 주문 상태가 3일째 변경되지 않습니다.</p><p>확인 부탁드립니다.</p>,True,False,False,False,57,배송 조회 페이지에서 주문 상태가 3일째 변경되지 않습니다. 확인 부탁드립니다.,44
+INQ-202607-003,2026-07-02 11:20:00,KR,ko-KR,NX-300,제품고장,제품 전원이 갑자기 꺼집니다. 충전기를 연결해도 반응이 없습니다. 감사합니다. 김고객 드림,"제품 전원이 갑자기 꺼집니다.
+
+충전기를 연결해도 반응이 없습니다.
+
+감사합니다.
+김고객 드림",False,False,True,False,52,제품 전원이 갑자기 꺼집니다. 충전기를 연결해도 반응이 없습니다. 감사합니다. 김고객 드림,50
+INQ-202607-004,2026-07-02 14:05:00,Korea,Korean,NX-100,사용법,설명서 링크가 열리지 않습니다: [URL] 다른 경로가 있나요?,설명서 링크가 열리지 않습니다: https://example.com/manual/nx100   다른 경로가 있나요?,False,True,False,True,64,설명서 링크가 열리지 않습니다: [URL] 다른 경로가 있나요?,35
+INQ-202607-005,2026-07-03 09:12:00,Republic of Korea,kor,NX-400,환불,지난주에 환불을 요청했는데 아직 처리되지 않았습니다.  진행 상태를 알려주세요.,지난주에 환불을 요청했는데 아직 처리되지 않았습니다.&nbsp; 진행 상태를 알려주세요.,False,False,False,False,49,지난주에 환불을 요청했는데 아직 처리되지 않았습니다.  진행 상태를 알려주세요.,44
+INQ-202607-006,2026-07-03 16:30:00,South Korea,ko,NX-500,보증,보증기간이 계정 화면에 표시되지 않습니다. 구매일은 2026-06-20입니다.,"보증기간이 계정 화면에
+표시되지 않습니다.	구매일은 2026-06-20입니다.",False,False,True,True,43,보증기간이 계정 화면에 표시되지 않습니다. 구매일은 2026-06-20입니다.,43
+INQ-202607-007,2026-07-04 08:40:00,United States,en,NX-100,Login,I cannot log in after resetting my password. The page keeps showing ERROR 401.,  I cannot log in after resetting my password.    The page keeps showing ERROR 401.  ,False,False,False,True,85,I cannot log in after resetting my password. The page keeps showing ERROR 401.,78
+INQ-202607-008,2026-07-04 12:15:00,USA,en-US,NX-200,Delivery,My package has not moved for four days. Please check the tracking status.,<div>My package has not moved for four days.</div><div>Please check the tracking status.</div>,True,False,False,False,94,My package has not moved for four days. Please check the tracking status.,73
+INQ-202607-009,2026-07-05 10:00:00,United Kingdom,English,NX-300,Product issue,"The device shuts down during charging. I tried another cable, but the issue remains. Best regards, Alex","The device shuts down during charging.
+
+I tried another cable, but the issue remains.
+
+Best regards,
+Alex",False,False,True,False,105,"The device shuts down during charging. I tried another cable, but the issue remains. Best regards, Alex",103
+INQ-202607-010,2026-07-05 15:45:00,Canada,en,NX-400,Refund,I submitted a refund request here: [URL] but received no confirmation.,I submitted a refund request here: https://example.com/refund?id=1004	but received no confirmation.,False,True,False,True,99,I submitted a refund request here: [URL] but received no confirmation.,70
+INQ-202607-011,2026-07-06 09:05:00,Australia,en-AU,NX-500,Warranty,"The warranty page shows ""no registered product"" although registration was completed.",The warranty page shows &quot;no registered product&quot; although registration was completed.,False,False,False,False,94,"The warranty page shows ""no registered product"" although registration was completed.",84
+INQ-202607-012,2026-07-06 17:20:00,United States,eng,NX-100,Manual,Could you provide the latest manual? The current download page is blank. Sent from my iPhone,"Could you provide the latest manual?
+The current download page is blank.
+Sent from my iPhone",False,False,True,False,94,Could you provide the latest manual? The current download page is blank. Sent from my iPhone,92
+INQ-202607-013,2026-07-07 09:30:00,Japan,ja,NX-100,ログイン,パスワードを変更した後、アプリにログインできません。 エラー401が表示されます。,  パスワードを変更した後、アプリにログインできません。   エラー401が表示されます。 ,False,False,False,True,46,パスワードを変更した後、アプリにログインできません。 エラー401が表示されます。,41
+INQ-202607-014,2026-07-07 13:10:00,日本,ja-JP,NX-200,配送,配送状況が更新されません。 追跡番号を確認してください。,<p>配送状況が更新されません。</p><p>追跡番号を確認してください。</p>,True,False,False,False,41,配送状況が更新されません。 追跡番号を確認してください。,28
+INQ-202607-015,2026-07-08 08:55:00,JP,Japanese,NX-300,製品不具合,充電中に電源が切れます。 別のケーブルでも同じです。 よろしくお願いいたします。 山田,"充電中に電源が切れます。
+
+別のケーブルでも同じです。
+
+よろしくお願いいたします。
+山田",False,False,True,False,45,充電中に電源が切れます。 別のケーブルでも同じです。 よろしくお願いいたします。 山田,43
+INQ-202607-016,2026-07-08 16:25:00,Japan,jpn,NX-400,返金,返金申請ページ [URL] を利用しましたが、確認メールが届きません。,返金申請ページ https://example.com/jp/refund を利用しましたが、確認メールが届きません。,False,True,False,False,59,返金申請ページ [URL] を利用しましたが、確認メールが届きません。,35
+INQ-202607-017,2026-07-09 10:40:00,日本,ja,NX-500,保証,保証期間が アカウント画面に表示されません。確認をお願いします。,保証期間が&nbsp;アカウント画面に表示されません。確認をお願いします。,False,False,False,False,37,保証期間が アカウント画面に表示されません。確認をお願いします。,32
+INQ-202607-018,2026-07-09 14:55:00,Japan,ja-JP,NX-100,説明書,説明書のPDFが 開きません。 最新版のリンクを教えてください。,"説明書のPDFが
+開きません。	最新版のリンクを教えてください。",False,False,True,True,32,説明書のPDFが 開きません。 最新版のリンクを教えてください。,32
+INQ-202607-019,2026-07-10 09:18:00,China,zh,NX-100,登录,修改密码后无法登录应用程序。 页面显示错误代码401。,  修改密码后无法登录应用程序。   页面显示错误代码401。 ,False,False,False,True,32,修改密码后无法登录应用程序。 页面显示错误代码401。,27
+INQ-202607-020,2026-07-10 11:35:00,中华人民共和国,zh-CN,NX-200,配送,物流信息已经四天没有更新。 请帮忙确认。,<div>物流信息已经四天没有更新。</div><div>请帮忙确认。</div>,True,False,False,False,41,物流信息已经四天没有更新。 请帮忙确认。,20
+INQ-202607-021,2026-07-11 08:45:00,CN,Chinese,NX-300,产品故障,充电时设备会自动关机。 更换充电线后问题仍然存在。 谢谢。 李先生,"充电时设备会自动关机。
+
+更换充电线后问题仍然存在。
+
+谢谢。
+李先生",False,False,True,False,35,充电时设备会自动关机。 更换充电线后问题仍然存在。 谢谢。 李先生,33
+INQ-202607-022,2026-07-11 15:30:00,China,zho,NX-400,退款,"我已经在 [URL] 提交退款申请,但没有收到确认。",我已经在 https://example.com/cn/refund 提交退款申请，但没有收到确认。,False,True,False,False,50,"我已经在 [URL] 提交退款申请,但没有收到确认。",26
+INQ-202607-023,2026-07-12 10:05:00,中华人民共和国,zh,NX-500,保修,"账户页面显示 没有注册产品,但我已经完成注册。",账户页面显示&nbsp;没有注册产品，但我已经完成注册。,False,False,False,False,28,"账户页面显示 没有注册产品,但我已经完成注册。",23
+INQ-202607-024,2026-07-12 17:40:00,China,zh-CN,NX-100,说明书,说明书下载页面 无法打开。 请提供最新链接。,"说明书下载页面
+无法打开。	请提供最新链接。",False,False,True,True,22,说明书下载页面 无法打开。 请提供最新链接。,22
+INQ-202607-025,2026-07-13 09:00:00,Spain,es,NX-100,Inicio de sesión,No puedo iniciar sesión después de cambiar la contraseña. Aparece el error 401.,  No puedo iniciar sesión después de cambiar la contraseña.   Aparece el error 401. ,False,False,False,True,84,No puedo iniciar sesión después de cambiar la contraseña. Aparece el error 401.,79
+INQ-202607-026,2026-07-13 13:22:00,España,es-ES,NX-200,Entrega,El estado del envío no cambia desde hace cuatro días. Necesito ayuda.,<p>El estado del envío no cambia desde hace cuatro días.</p><p>Necesito ayuda.</p>,True,False,False,False,82,El estado del envío no cambia desde hace cuatro días. Necesito ayuda.,69
+INQ-202607-027,2026-07-14 08:35:00,ES,Spanish,NX-300,Fallo del producto,"El dispositivo se apaga durante la carga. Probé otro cable y ocurre lo mismo. Saludos, María","El dispositivo se apaga durante la carga.
+
+Probé otro cable y ocurre lo mismo.
+
+Saludos,
+María",False,False,True,False,94,"El dispositivo se apaga durante la carga. Probé otro cable y ocurre lo mismo. Saludos, María",92
+INQ-202607-028,2026-07-14 16:15:00,Spain,spa,NX-400,Reembolso,Solicité el reembolso en [URL] pero no recibí confirmación.,Solicité el reembolso en https://example.com/es/refund	pero no recibí confirmación.,False,True,False,True,83,Solicité el reembolso en [URL] pero no recibí confirmación.,59
+INQ-202607-029,2026-07-15 10:20:00,España,es,NX-500,Garantía,"La página muestra ""producto no registrado"" aunque completé el registro.",La página muestra &quot;producto no registrado&quot; aunque completé el registro.,False,False,False,False,81,"La página muestra ""producto no registrado"" aunque completé el registro.",71
+INQ-202607-030,2026-07-15 15:48:00,Spain,es-ES,NX-100,Manual,El manual en PDF no se abre. ¿Puede proporcionar un enlace nuevo?,"El manual en PDF
+no se abre.	¿Puede proporcionar un enlace nuevo?",False,False,True,True,65,El manual en PDF no se abre. ¿Puede proporcionar un enlace nuevo?,65
+INQ-202607-031,2026-07-16 09:10:00,France,fr,NX-100,Connexion,Je ne peux plus me connecter après la modification du mot de passe. Erreur 401.,  Je ne peux plus me connecter après la modification du mot de passe.   Erreur 401. ,False,False,False,True,84,Je ne peux plus me connecter après la modification du mot de passe. Erreur 401.,79
+INQ-202607-032,2026-07-16 12:40:00,France,fr-FR,NX-200,Livraison,Le suivi du colis n'a pas changé depuis quatre jours. Merci de vérifier.,<div>Le suivi du colis n'a pas changé depuis quatre jours.</div><div>Merci de vérifier.</div>,True,False,False,False,93,Le suivi du colis n'a pas changé depuis quatre jours. Merci de vérifier.,72
+INQ-202607-033,2026-07-17 08:50:00,FR,French,NX-300,Panne,"L'appareil s'éteint pendant la charge. J'ai essayé un autre câble. Cordialement, Pierre","L'appareil s'éteint pendant la charge.
+
+J'ai essayé un autre câble.
+
+Cordialement,
+Pierre",False,False,True,False,89,"L'appareil s'éteint pendant la charge. J'ai essayé un autre câble. Cordialement, Pierre",87
+INQ-202607-034,2026-07-17 14:30:00,France,fra,NX-400,Remboursement,J'ai utilisé [URL] mais je n'ai reçu aucune confirmation.,J'ai utilisé https://example.com/fr/refund	mais je n'ai reçu aucune confirmation.,False,True,False,True,81,J'ai utilisé [URL] mais je n'ai reçu aucune confirmation.,57
+INQ-202607-035,2026-07-18 10:10:00,France,fr,NX-500,Garantie,"La page indique ""aucun produit enregistré"" alors que l'enregistrement est terminé.",La page indique &quot;aucun produit enregistré&quot; alors que l'enregistrement est terminé.,False,False,False,False,92,"La page indique ""aucun produit enregistré"" alors que l'enregistrement est terminé.",82
+INQ-202607-036,2026-07-18 17:25:00,FR,fr-FR,NX-100,Manuel,Le manuel PDF ne s'ouvre pas. Pouvez-vous fournir un nouveau lien ?,"Le manuel PDF
+ne s'ouvre pas.	Pouvez-vous fournir un nouveau lien ?",False,False,True,True,67,Le manuel PDF ne s'ouvre pas. Pouvez-vous fournir un nouveau lien ?,67
+INQ-202607-037,2026-07-19 08:30:00,Germany,de,NX-100,Anmeldung,Nach der Passwortänderung kann ich mich nicht anmelden. Fehler 401 wird angezeigt.,  Nach der Passwortänderung kann ich mich nicht anmelden.   Fehler 401 wird angezeigt. ,False,False,False,True,87,Nach der Passwortänderung kann ich mich nicht anmelden. Fehler 401 wird angezeigt.,82
+INQ-202607-038,2026-07-19 11:45:00,Deutschland,de-DE,NX-200,Lieferung,Der Versandstatus wurde seit vier Tagen nicht aktualisiert. Bitte prüfen.,<p>Der Versandstatus wurde seit vier Tagen nicht aktualisiert.</p><p>Bitte prüfen.</p>,True,False,False,False,86,Der Versandstatus wurde seit vier Tagen nicht aktualisiert. Bitte prüfen.,73
+INQ-202607-039,2026-07-20 09:25:00,DE,German,NX-300,Produktfehler,"Das Gerät schaltet sich beim Laden aus. Ein anderes Kabel hat nicht geholfen. Viele Grüße, Anna","Das Gerät schaltet sich beim Laden aus.
+
+Ein anderes Kabel hat nicht geholfen.
+
+Viele Grüße,
+Anna",False,False,True,False,97,"Das Gerät schaltet sich beim Laden aus. Ein anderes Kabel hat nicht geholfen. Viele Grüße, Anna",95
+INQ-202607-040,2026-07-20 15:55:00,Germany,deu,NX-400,Rückerstattung,"Ich habe [URL] verwendet, aber keine Bestätigung erhalten.","Ich habe https://example.com/de/refund verwendet,	aber keine Bestätigung erhalten.",False,True,False,True,82,"Ich habe [URL] verwendet, aber keine Bestätigung erhalten.",58
+INQ-202607-041,2026-07-21 10:12:00,Deutschland,de,NX-500,Garantie,"Die Seite zeigt ""kein registriertes Produkt"", obwohl die Registrierung abgeschlossen ist.","Die Seite zeigt &quot;kein registriertes Produkt&quot;, obwohl die Registrierung abgeschlossen ist.",False,False,False,False,99,"Die Seite zeigt ""kein registriertes Produkt"", obwohl die Registrierung abgeschlossen ist.",89
+INQ-202607-042,2026-07-21 16:35:00,Germany,de-DE,NX-100,Handbuch,Das PDF-Handbuch lässt sich nicht öffnen. Bitte senden Sie einen neuen Link.,"Das PDF-Handbuch
+lässt sich nicht öffnen.	Bitte senden Sie einen neuen Link.",False,False,True,True,76,Das PDF-Handbuch lässt sich nicht öffnen. Bitte senden Sie einen neuen Link.,76
+INQ-202607-043,2026-07-22 09:08:00,Vietnam,vi,NX-100,Đăng nhập,Tôi không thể đăng nhập sau khi đổi mật khẩu. Màn hình hiển thị lỗi 401.,  Tôi không thể đăng nhập sau khi đổi mật khẩu.   Màn hình hiển thị lỗi 401. ,False,False,False,True,77,Tôi không thể đăng nhập sau khi đổi mật khẩu. Màn hình hiển thị lỗi 401.,72
+INQ-202607-044,2026-07-22 13:18:00,Việt Nam,vi-VN,NX-200,Giao hàng,Trạng thái giao hàng không thay đổi trong bốn ngày. Vui lòng kiểm tra.,<div>Trạng thái giao hàng không thay đổi trong bốn ngày.</div><div>Vui lòng kiểm tra.</div>,True,False,False,False,91,Trạng thái giao hàng không thay đổi trong bốn ngày. Vui lòng kiểm tra.,70
+INQ-202607-045,2026-07-23 08:42:00,VN,Vietnamese,NX-300,Lỗi sản phẩm,"Thiết bị tự tắt khi đang sạc. Tôi đã thử cáp khác nhưng vẫn vậy. Trân trọng, Minh","Thiết bị tự tắt khi đang sạc.
+
+Tôi đã thử cáp khác nhưng vẫn vậy.
+
+Trân trọng,
+Minh",False,False,True,False,83,"Thiết bị tự tắt khi đang sạc. Tôi đã thử cáp khác nhưng vẫn vậy. Trân trọng, Minh",81
+INQ-202607-046,2026-07-23 15:05:00,Vietnam,vie,NX-400,Hoàn tiền,Tôi đã gửi yêu cầu tại [URL] nhưng chưa nhận được xác nhận.,Tôi đã gửi yêu cầu tại https://example.com/vn/refund	nhưng chưa nhận được xác nhận.,False,True,False,True,83,Tôi đã gửi yêu cầu tại [URL] nhưng chưa nhận được xác nhận.,59
+INQ-202607-047,2026-07-24 10:30:00,Việt Nam,vi,NX-500,Bảo hành,"Trang hiển thị ""chưa đăng ký sản phẩm"" mặc dù tôi đã đăng ký.",Trang hiển thị &quot;chưa đăng ký sản phẩm&quot; mặc dù tôi đã đăng ký.,False,False,False,False,71,"Trang hiển thị ""chưa đăng ký sản phẩm"" mặc dù tôi đã đăng ký.",61
+INQ-202607-048,2026-07-24 16:50:00,Vietnam,vi-VN,NX-100,Hướng dẫn,Tệp hướng dẫn PDF không mở được. Vui lòng cung cấp liên kết mới.,"Tệp hướng dẫn PDF
+không mở được.	Vui lòng cung cấp liên kết mới.",False,False,True,True,64,Tệp hướng dẫn PDF không mở được. Vui lòng cung cấp liên kết mới.,64

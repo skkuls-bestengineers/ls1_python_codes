@@ -1,0 +1,50 @@
+﻿response_id,inquiry_id,responded_at,agent_id,agent_name,response_channel,response_status,response_text
+RES-0001,INQ-202607-001,2026-07-01 11:15:00,AGT-101,김서연,Email,COMPLETED,문의 내용을 확인했습니다. 담당 부서에서 제품 정보와 처리 이력을 검토하고 있으며 확인되는 대로 안내드리겠습니다.
+RES-0002,INQ-202607-002,2026-07-01 15:42:00,AGT-102,이도윤,Web,COMPLETED,문의 내용을 확인했습니다. 담당 부서에서 제품 정보와 처리 이력을 검토하고 있으며 확인되는 대로 안내드리겠습니다.
+RES-0003,INQ-202607-003,2026-07-02 20:20:00,AGT-103,Emma Wilson,Chat,IN_PROGRESS,문의 내용을 확인했습니다. 담당 부서에서 제품 정보와 처리 이력을 검토하고 있으며 확인되는 대로 안내드리겠습니다.
+RES-0004,INQ-202607-003,2026-07-03 04:20:00,AGT-104,佐藤美咲,Email,COMPLETED,"확인이 완료되었습니다. 안내드린 절차에 따라 다시 시도해 주시기 바라며, 문제가 계속되면 추가 화면을 보내주세요."
+RES-0005,INQ-202607-004,2026-07-03 04:05:00,AGT-104,佐藤美咲,Email,COMPLETED,문의 내용을 확인했습니다. 담당 부서에서 제품 정보와 처리 이력을 검토하고 있으며 확인되는 대로 안내드리겠습니다.
+RES-0006,INQ-202607-005,2026-07-04 05:12:00,AGT-105,王晓明,Web,COMPLETED,문의 내용을 확인했습니다. 담당 부서에서 제품 정보와 처리 이력을 검토하고 있으며 확인되는 대로 안내드리겠습니다.
+RES-0007,INQ-202607-007,2026-07-05 17:40:00,AGT-107,Sophie Martin,Email,COMPLETED,We have received your inquiry. Our support team is reviewing the product information and service history.
+RES-0008,INQ-202607-008,2026-07-06 12:15:00,AGT-108,Nguyễn Minh,Web,COMPLETED,We have received your inquiry. Our support team is reviewing the product information and service history.
+RES-0009,INQ-202607-009,2026-07-05 16:00:00,AGT-101,김서연,Chat,COMPLETED,We have received your inquiry. Our support team is reviewing the product information and service history.
+RES-0010,INQ-202607-010,2026-07-06 02:45:00,AGT-102,이도윤,Email,IN_PROGRESS,We have received your inquiry. Our support team is reviewing the product information and service history.
+RES-0011,INQ-202607-010,2026-07-06 12:45:00,AGT-103,Emma Wilson,Web,COMPLETED,"The review has been completed. Please follow the steps provided, and contact us again if the issue continues."
+RES-0012,INQ-202607-011,2026-07-07 03:05:00,AGT-103,Emma Wilson,Web,COMPLETED,We have received your inquiry. Our support team is reviewing the product information and service history.
+RES-0013,INQ-202607-012,2026-07-07 18:20:00,AGT-104,佐藤美咲,Chat,COMPLETED,We have received your inquiry. Our support team is reviewing the product information and service history.
+RES-0014,INQ-202607-013,2026-07-07 11:30:00,AGT-105,王晓明,Email,COMPLETED,お問い合わせを受け付けました。担当部署で製品情報と対応履歴を確認しています。
+RES-0015,INQ-202607-014,2026-07-07 18:10:00,AGT-106,Lucía García,Web,COMPLETED,お問い合わせを受け付けました。担当部署で製品情報と対応履歴を確認しています。
+RES-0016,INQ-202607-015,2026-07-08 17:55:00,AGT-107,Sophie Martin,Chat,COMPLETED,お問い合わせを受け付けました。担当部署で製品情報と対応履歴を確認しています。
+RES-0017,INQ-202607-016,2026-07-09 06:25:00,AGT-108,Nguyễn Minh,Email,COMPLETED,お問い合わせを受け付けました。担当部署で製品情報と対応履歴を確認しています。
+RES-0018,INQ-202607-017,2026-07-10 06:40:00,AGT-101,김서연,Web,COMPLETED,お問い合わせを受け付けました。担当部署で製品情報と対応履歴を確認しています。
+RES-0019,INQ-202607-019,2026-07-11 18:18:00,AGT-103,Emma Wilson,Email,COMPLETED,我们已收到您的咨询。客服团队正在确认产品信息和处理记录。
+RES-0020,INQ-202607-020,2026-07-12 11:35:00,AGT-104,佐藤美咲,Web,COMPLETED,我们已收到您的咨询。客服团队正在确认产品信息和处理记录。
+RES-0021,INQ-202607-021,2026-07-11 14:45:00,AGT-105,王晓明,Chat,IN_PROGRESS,我们已收到您的咨询。客服团队正在确认产品信息和处理记录。
+RES-0022,INQ-202607-021,2026-07-11 20:45:00,AGT-106,Lucía García,Email,COMPLETED,核实已经完成。请按照提供的步骤操作，如问题仍然存在，请发送更多信息。
+RES-0023,INQ-202607-022,2026-07-12 02:30:00,AGT-106,Lucía García,Email,COMPLETED,我们已收到您的咨询。客服团队正在确认产品信息和处理记录。
+RES-0024,INQ-202607-023,2026-07-13 04:05:00,AGT-107,Sophie Martin,Web,COMPLETED,我们已收到您的咨询。客服团队正在确认产品信息和处理记录。
+RES-0025,INQ-202607-024,2026-07-13 18:40:00,AGT-108,Nguyễn Minh,Chat,COMPLETED,我们已收到您的咨询。客服团队正在确认产品信息和处理记录。
+RES-0026,INQ-202607-025,2026-07-13 11:00:00,AGT-101,김서연,Email,COMPLETED,Hemos recibido su consulta. El equipo de soporte está revisando la información del producto y el historial del caso.
+RES-0027,INQ-202607-026,2026-07-13 18:22:00,AGT-102,이도윤,Web,COMPLETED,Hemos recibido su consulta. El equipo de soporte está revisando la información del producto y el historial del caso.
+RES-0028,INQ-202607-027,2026-07-14 17:35:00,AGT-103,Emma Wilson,Chat,COMPLETED,Hemos recibido su consulta. El equipo de soporte está revisando la información del producto y el historial del caso.
+RES-0029,INQ-202607-028,2026-07-15 06:15:00,AGT-104,佐藤美咲,Email,IN_PROGRESS,Hemos recibido su consulta. El equipo de soporte está revisando la información del producto y el historial del caso.
+RES-0030,INQ-202607-028,2026-07-15 14:15:00,AGT-105,王晓明,Web,COMPLETED,La revisión ha finalizado. Siga los pasos indicados y vuelva a contactarnos si el problema continúa.
+RES-0031,INQ-202607-029,2026-07-16 06:20:00,AGT-105,王晓明,Web,COMPLETED,Hemos recibido su consulta. El equipo de soporte está revisando la información del producto y el historial del caso.
+RES-0032,INQ-202607-030,2026-07-16 18:48:00,AGT-106,Lucía García,Chat,COMPLETED,Hemos recibido su consulta. El equipo de soporte está revisando la información del producto y el historial del caso.
+RES-0033,INQ-202607-032,2026-07-18 12:40:00,AGT-108,Nguyễn Minh,Web,COMPLETED,Nous avons bien reçu votre demande. Notre équipe vérifie les informations du produit et l'historique du dossier.
+RES-0034,INQ-202607-033,2026-07-17 14:50:00,AGT-101,김서연,Chat,COMPLETED,Nous avons bien reçu votre demande. Notre équipe vérifie les informations du produit et l'historique du dossier.
+RES-0035,INQ-202607-034,2026-07-18 01:30:00,AGT-102,이도윤,Email,COMPLETED,Nous avons bien reçu votre demande. Notre équipe vérifie les informations du produit et l'historique du dossier.
+RES-0036,INQ-202607-035,2026-07-19 04:10:00,AGT-103,Emma Wilson,Web,COMPLETED,Nous avons bien reçu votre demande. Notre équipe vérifie les informations du produit et l'historique du dossier.
+RES-0037,INQ-202607-036,2026-07-19 18:25:00,AGT-104,佐藤美咲,Chat,COMPLETED,We have received your inquiry. Our support team is reviewing the product information and service history.
+RES-0038,INQ-202607-037,2026-07-19 10:30:00,AGT-105,王晓明,Email,COMPLETED,Wir haben Ihre Anfrage erhalten. Unser Support-Team prüft derzeit die Produktinformationen und den bisherigen Verlauf.
+RES-0039,INQ-202607-038,2026-07-19 16:45:00,AGT-106,Lucía García,Web,COMPLETED,Wir haben Ihre Anfrage erhalten. Unser Support-Team prüft derzeit die Produktinformationen und den bisherigen Verlauf.
+RES-0040,INQ-202607-039,2026-07-20 18:25:00,AGT-107,Sophie Martin,Chat,IN_PROGRESS,Wir haben Ihre Anfrage erhalten. Unser Support-Team prüft derzeit die Produktinformationen und den bisherigen Verlauf.
+RES-0041,INQ-202607-039,2026-07-21 03:25:00,AGT-108,Nguyễn Minh,Email,COMPLETED,"Die Prüfung ist abgeschlossen. Bitte führen Sie die beschriebenen Schritte aus und melden Sie sich erneut, falls das Problem besteht."
+RES-0042,INQ-202607-040,2026-07-21 05:55:00,AGT-108,Nguyễn Minh,Email,COMPLETED,Wir haben Ihre Anfrage erhalten. Unser Support-Team prüft derzeit die Produktinformationen und den bisherigen Verlauf.
+RES-0043,INQ-202607-041,2026-07-22 06:12:00,AGT-101,김서연,Web,COMPLETED,Wir haben Ihre Anfrage erhalten. Unser Support-Team prüft derzeit die Produktinformationen und den bisherigen Verlauf.
+RES-0044,INQ-202607-042,2026-07-22 19:35:00,AGT-102,이도윤,Chat,COMPLETED,Wir haben Ihre Anfrage erhalten. Unser Support-Team prüft derzeit die Produktinformationen und den bisherigen Verlauf.
+RES-0045,INQ-202607-043,2026-07-23 18:08:00,AGT-103,Emma Wilson,Email,COMPLETED,Chúng tôi đã nhận được yêu cầu. Bộ phận hỗ trợ đang kiểm tra thông tin sản phẩm và lịch sử xử lý.
+RES-0046,INQ-202607-045,2026-07-23 14:42:00,AGT-105,王晓明,Chat,COMPLETED,Chúng tôi đã nhận được yêu cầu. Bộ phận hỗ trợ đang kiểm tra thông tin sản phẩm và lịch sử xử lý.
+RES-0047,INQ-202607-046,2026-07-24 02:05:00,AGT-106,Lucía García,Email,COMPLETED,Chúng tôi đã nhận được yêu cầu. Bộ phận hỗ trợ đang kiểm tra thông tin sản phẩm và lịch sử xử lý.
+RES-0048,INQ-202607-047,2026-07-25 04:30:00,AGT-107,Sophie Martin,Web,COMPLETED,Chúng tôi đã nhận được yêu cầu. Bộ phận hỗ trợ đang kiểm tra thông tin sản phẩm và lịch sử xử lý.
+RES-0049,INQ-202607-048,2026-07-25 17:50:00,AGT-108,Nguyễn Minh,Chat,COMPLETED,Chúng tôi đã nhận được yêu cầu. Bộ phận hỗ trợ đang kiểm tra thông tin sản phẩm và lịch sử xử lý.

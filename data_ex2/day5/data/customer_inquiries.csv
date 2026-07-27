@@ -1,0 +1,49 @@
+﻿inquiry_id,received_at,country_standard,region,language_standard,product_code,inquiry_type,inquiry_text,mapping_status
+INQ-202607-001,2026-07-01 09:15:00,Republic of Korea,East Asia,Korean,NX-100,로그인,앱에 로그인하려고 하면 오류 코드 ERR-401이 표시됩니다. 비밀번호를 변경해도 동일합니다.,MATCHED
+INQ-202607-002,2026-07-01 10:42:00,Republic of Korea,East Asia,Korean,NX-200,배송,배송 조회 페이지에서 주문 상태가 3일째 변경되지 않습니다. 확인 부탁드립니다.,MATCHED
+INQ-202607-003,2026-07-02 11:20:00,Republic of Korea,East Asia,Korean,NX-300,제품고장,제품 전원이 갑자기 꺼집니다. 충전기를 연결해도 반응이 없습니다. 감사합니다. 김고객 드림,MATCHED
+INQ-202607-004,2026-07-02 14:05:00,Republic of Korea,East Asia,Korean,NX-100,사용법,설명서 링크가 열리지 않습니다: [URL] 다른 경로가 있나요?,MATCHED
+INQ-202607-005,2026-07-03 09:12:00,Republic of Korea,East Asia,Korean,NX-400,환불,지난주에 환불을 요청했는데 아직 처리되지 않았습니다.  진행 상태를 알려주세요.,MATCHED
+INQ-202607-006,2026-07-03 16:30:00,Korea Republic,Unknown,Korean,NX-500,보증,보증기간이 계정 화면에 표시되지 않습니다. 구매일은 2026-06-20입니다.,CHECK
+INQ-202607-007,2026-07-04 08:40:00,United States of America,North America,English,NX-100,Login,I cannot log in after resetting my password. The page keeps showing ERROR 401.,MATCHED
+INQ-202607-008,2026-07-04 12:15:00,United States of America,North America,English,NX-200,Delivery,My package has not moved for four days. Please check the tracking status.,MATCHED
+INQ-202607-009,2026-07-05 10:00:00,United Kingdom,Europe,English,NX-300,Product issue,"The device shuts down during charging. I tried another cable, but the issue remains. Best regards, Alex",MATCHED
+INQ-202607-010,2026-07-05 15:45:00,Canada,North America,English,NX-400,Refund,I submitted a refund request here: [URL] but received no confirmation.,MATCHED
+INQ-202607-011,2026-07-06 09:05:00,Australia,Oceania,English,NX-500,Warranty,"The warranty page shows ""no registered product"" although registration was completed.",MATCHED
+INQ-202607-012,2026-07-06 17:20:00,United States of America,North America,ENGLISH_US,NX-100,Manual,Could you provide the latest manual? The current download page is blank. Sent from my iPhone,CHECK
+INQ-202607-013,2026-07-07 09:30:00,Japan,East Asia,Japanese,NX-100,ログイン,パスワードを変更した後、アプリにログインできません。 エラー401が表示されます。,MATCHED
+INQ-202607-014,2026-07-07 13:10:00,Japan,East Asia,Japanese,NX-200,配送,配送状況が更新されません。 追跡番号を確認してください。,MATCHED
+INQ-202607-015,2026-07-08 08:55:00,Japan,East Asia,Japanese,NX-300,製品不具合,充電中に電源が切れます。 別のケーブルでも同じです。 よろしくお願いいたします。 山田,MATCHED
+INQ-202607-016,2026-07-08 16:25:00,Japan,East Asia,Japanese,NX-400,返金,返金申請ページ [URL] を利用しましたが、確認メールが届きません。,MATCHED
+INQ-202607-017,2026-07-09 10:40:00,Japan,East Asia,Japanese,NX-500,保証,保証期間が アカウント画面に表示されません。確認をお願いします。,MATCHED
+INQ-202607-018,2026-07-09 14:55:00,Japan,East Asia,Japanese,NX-100,説明書,説明書のPDFが 開きません。 最新版のリンクを教えてください。,MATCHED
+INQ-202607-019,2026-07-10 09:18:00,China,East Asia,Chinese,NX-100,登录,修改密码后无法登录应用程序。 页面显示错误代码401。,MATCHED
+INQ-202607-020,2026-07-10 11:35:00,China,East Asia,Chinese,NX-200,配送,物流信息已经四天没有更新。 请帮忙确认。,MATCHED
+INQ-202607-021,2026-07-11 08:45:00,China,East Asia,Chinese,NX-300,产品故障,充电时设备会自动关机。 更换充电线后问题仍然存在。 谢谢。 李先生,MATCHED
+INQ-202607-022,2026-07-11 15:30:00,China,East Asia,Chinese,NX-400,退款,"我已经在 [URL] 提交退款申请,但没有收到确认。",MATCHED
+INQ-202607-023,2026-07-12 10:05:00,China,East Asia,Chinese,NX-500,保修,"账户页面显示 没有注册产品,但我已经完成注册。",MATCHED
+INQ-202607-024,2026-07-12 17:40:00,PR China,Unknown,Chinese,NX-100,说明书,说明书下载页面 无法打开。 请提供最新链接。,CHECK
+INQ-202607-025,2026-07-13 09:00:00,Spain,Europe,Spanish,NX-100,Inicio de sesión,No puedo iniciar sesión después de cambiar la contraseña. Aparece el error 401.,MATCHED
+INQ-202607-026,2026-07-13 13:22:00,Spain,Europe,Spanish,NX-200,Entrega,El estado del envío no cambia desde hace cuatro días. Necesito ayuda.,MATCHED
+INQ-202607-027,2026-07-14 08:35:00,Spain,Europe,Spanish,NX-300,Fallo del producto,"El dispositivo se apaga durante la carga. Probé otro cable y ocurre lo mismo. Saludos, María",MATCHED
+INQ-202607-028,2026-07-14 16:15:00,Spain,Europe,Spanish,NX-400,Reembolso,Solicité el reembolso en [URL] pero no recibí confirmación.,MATCHED
+INQ-202607-029,2026-07-15 10:20:00,Spain,Europe,Spanish,NX-500,Garantía,"La página muestra ""producto no registrado"" aunque completé el registro.",MATCHED
+INQ-202607-030,2026-07-15 15:48:00,Spain,Europe,Spanish,NX-100,Manual,El manual en PDF no se abre. ¿Puede proporcionar un enlace nuevo?,MATCHED
+INQ-202607-031,2026-07-16 09:10:00,France,Europe,French,NX-100,Connexion,Je ne peux plus me connecter après la modification du mot de passe. Erreur 401.,MATCHED
+INQ-202607-032,2026-07-16 12:40:00,France,Europe,French,NX-200,Livraison,Le suivi du colis n'a pas changé depuis quatre jours. Merci de vérifier.,MATCHED
+INQ-202607-033,2026-07-17 08:50:00,France,Europe,French,NX-300,Panne,"L'appareil s'éteint pendant la charge. J'ai essayé un autre câble. Cordialement, Pierre",MATCHED
+INQ-202607-034,2026-07-17 14:30:00,France,Europe,French,NX-400,Remboursement,J'ai utilisé [URL] mais je n'ai reçu aucune confirmation.,MATCHED
+INQ-202607-035,2026-07-18 10:10:00,France,Europe,French,NX-500,Garantie,"La page indique ""aucun produit enregistré"" alors que l'enregistrement est terminé.",MATCHED
+INQ-202607-036,2026-07-18 17:25:00,France,Europe,French_FR,NX-100,Manuel,Le manuel PDF ne s'ouvre pas. Pouvez-vous fournir un nouveau lien ?,CHECK
+INQ-202607-037,2026-07-19 08:30:00,Germany,Europe,German,NX-100,Anmeldung,Nach der Passwortänderung kann ich mich nicht anmelden. Fehler 401 wird angezeigt.,MATCHED
+INQ-202607-038,2026-07-19 11:45:00,Germany,Europe,German,NX-200,Lieferung,Der Versandstatus wurde seit vier Tagen nicht aktualisiert. Bitte prüfen.,MATCHED
+INQ-202607-039,2026-07-20 09:25:00,Germany,Europe,German,NX-300,Produktfehler,"Das Gerät schaltet sich beim Laden aus. Ein anderes Kabel hat nicht geholfen. Viele Grüße, Anna",MATCHED
+INQ-202607-040,2026-07-20 15:55:00,Germany,Europe,German,NX-400,Rückerstattung,"Ich habe [URL] verwendet, aber keine Bestätigung erhalten.",MATCHED
+INQ-202607-041,2026-07-21 10:12:00,Germany,Europe,German,NX-500,Garantie,"Die Seite zeigt ""kein registriertes Produkt"", obwohl die Registrierung abgeschlossen ist.",MATCHED
+INQ-202607-042,2026-07-21 16:35:00,Germany,Europe,German,NX-100,Handbuch,Das PDF-Handbuch lässt sich nicht öffnen. Bitte senden Sie einen neuen Link.,MATCHED
+INQ-202607-043,2026-07-22 09:08:00,Viet Nam,Southeast Asia,Vietnamese,NX-100,Đăng nhập,Tôi không thể đăng nhập sau khi đổi mật khẩu. Màn hình hiển thị lỗi 401.,MATCHED
+INQ-202607-044,2026-07-22 13:18:00,Viet Nam,Southeast Asia,Vietnamese,NX-200,Giao hàng,Trạng thái giao hàng không thay đổi trong bốn ngày. Vui lòng kiểm tra.,MATCHED
+INQ-202607-045,2026-07-23 08:42:00,Viet Nam,Southeast Asia,Vietnamese,NX-300,Lỗi sản phẩm,"Thiết bị tự tắt khi đang sạc. Tôi đã thử cáp khác nhưng vẫn vậy. Trân trọng, Minh",MATCHED
+INQ-202607-046,2026-07-23 15:05:00,Viet Nam,Southeast Asia,Vietnamese,NX-400,Hoàn tiền,Tôi đã gửi yêu cầu tại [URL] nhưng chưa nhận được xác nhận.,MATCHED
+INQ-202607-047,2026-07-24 10:30:00,Viet Nam,Southeast Asia,Vietnamese,NX-500,Bảo hành,"Trang hiển thị ""chưa đăng ký sản phẩm"" mặc dù tôi đã đăng ký.",MATCHED
+INQ-202607-048,2026-07-24 16:50:00,Viet Nam,Southeast Asia,Vietnamese,NX-100,Hướng dẫn,Tệp hướng dẫn PDF không mở được. Vui lòng cung cấp liên kết mới.,MATCHED
